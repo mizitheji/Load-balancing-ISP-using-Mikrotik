@@ -97,7 +97,7 @@ All three WANs carry traffic at once; their sum matches the LAN output.
 
 ### 🔁 Failover
 
-WAN1 disabled at 00:45 and restored at 00:50. WAN2 picked up WAN1's share
+WAN1 disabled at 17:40 and restored at 17:45. WAN2 picked up WAN1's share
 and LAN traffic stayed steady.
 
 ![Failover test](screenshots/failover-test.png)
