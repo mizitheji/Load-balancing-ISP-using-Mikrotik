@@ -93,14 +93,14 @@ flowchart TB
 
 All three WANs carry traffic at once; their sum matches the LAN output.
 
-![PCC traffic split](screenshots/06-pcc-traffic-split.png)
+![PCC traffic split](screenshots/pcc-traffic-split.png)
 
 ### 🔁 Failover
 
 WAN1 disabled at 00:45 and restored at 00:50. WAN2 picked up WAN1's share
 and LAN traffic stayed steady.
 
-![Failover test](screenshots/07-failover-test.png)
+![Failover test](screenshots/failover-test.png)
 
 📄 Full results and test steps: [docs/05-testing.md](docs/05-testing.md)
 
