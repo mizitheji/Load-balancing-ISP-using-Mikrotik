@@ -1,0 +1,14 @@
+# Router backups and exports may contain secrets
+*.backup
+*-export-full.rsc
+
+# Local notes
+*.local.md
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.swp
